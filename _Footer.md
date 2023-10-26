@@ -1,1 +1,0 @@
-![](Screenshot_20231026_110057_Chrome)
